@@ -9,8 +9,6 @@
 
 - 🌱 I’m currently learning **AWS Cloud Services, DevOps Tools, Terraform, Docker, Kubernetes, Jenkins, Ansible, CI/CD Pipelines, and Cloud Automation**
 
-- 💬 Ask me about **AWS | Cloud Computing | EC2 | S3 | IAM | VPC | Docker | Terraform | Jenkins | Linux | Git & GitHub | CI/CD**
-
 - 📫 How to reach me **tanmayhatgaonkar@gmail.com**
 
 - ⚡ Fun fact **I enjoy turning ideas into working projects and improving them step by step**
